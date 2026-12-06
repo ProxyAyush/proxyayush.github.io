@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore the evolution of PCR-related tumor pathology across actual NIH PubMed citation records.">
+  <title>Pathology Atlas · PubMed Research Explorer</title>
+  <link rel="stylesheet" href="app.css">
+  <script defer src="atlas-data.js"></script>
+  <script defer src="theses.js"></script>
+  <script defer src="atlas.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#map"><span class="brand-mark" aria-hidden="true">✳</span> Pathology Atlas</a>
+    <nav aria-label="Sections"><a href="opportunities.html">Ranked opportunities</a><a href="marker.html">THBD marker</a>
+      <a href="#map" aria-current="page">3D map</a>
+      <a href="#timeline">Evolution</a>
+      <a href="#theses">Thesis leads</a>
+      <a href="audit.html">Evidence audit</a>
+      <a href="#methods">Methods</a>
+    </nav>
+    <a class="download" href="audit.html#downloads">Get datasets <span aria-hidden="true">↓</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="kicker"><i></i> NIH PUBMED · MOLECULAR PATHOLOGY</div>
+      <h1>Where diagnostic<br>research connects<span>.</span></h1>
+      <div class="intro"><a href="opportunities.html" style="display:inline-block;margin-bottom:.75rem">Explore 33,001 ranked disease–marker opportunities</a>
+        <p>Explore PCR-related tumor pathology across four decades. Follow links between diseases, assays and specimen workflows to find testable questions for an MD thesis.</p>
+        <span id="snapshot"></span><p class="audit-entry"><a href="audit.html">Explore the 41.5-million-record audit</a></p>
+      </div>
+    </section>
+
+    <div class="metrics" aria-label="Corpus summary">
+      <div><span>Citations in the PCR search</span><strong id="record-count">—</strong></div>
+      <div><span>Publication window</span><strong id="date-range">—</strong></div>
+      <div><span>Mapped topics</span><strong id="topic-count">—</strong></div>
+      <div><span>India affiliation mentions</span><strong id="india-count">—</strong></div>
+    </div>
+
+    <section id="map" class="map-section">
+      <div class="section-head">
+        <div><div class="kicker">LITERATURE NETWORK</div><h2>Explore the connections</h2></div>
+        <p>Drag to orbit, scroll to zoom, and select a node or connection to trace it back to PubMed.</p>
+      </div>
+      <div class="explorer">
+        <div class="map">
+          <div class="map-toolbar">
+            <label>Publication era <select id="era"><option value="all">All years</option></select></label>
+            <label>Minimum shared papers <select id="threshold"><option value="10">10+</option><option value="25" selected>25+</option><option value="50">50+</option><option value="100">100+</option><option value="250">250+</option></select></label>
+            <button type="button" id="reset">Reset view</button>
+          </div>
+          <div class="stage">
+            <canvas id="graph" aria-label="Three-dimensional network of keyword co-mentions in PubMed records. Use the topic selectors to browse without the canvas."></canvas>
+            <div class="map-notes"><span>3D CO-MENTION GRAPH</span><span id="graph-status" aria-live="polite"></span></div>
+          </div>
+          <div class="legend" aria-label="Node categories">
+            <span><i class="disease"></i>Disease</span>
+            <span><i class="method"></i>Method</span>
+            <span><i class="workflow"></i>Workflow</span>
+            <span><i class="marker"></i>Marker</span>
+          </div>
+        </div>
+        <aside class="inspector" aria-label="Research evidence">
+          <div class="kicker">EVIDENCE EXPLORER</div>
+          <label>Topic <select id="topic-a" aria-label="First topic"></select></label>
+          <label>Compare with <select id="topic-b" aria-label="Second topic"><option value="">All related topics</option></select></label>
+          <div id="evidence" aria-live="polite"></div>
+        </aside>
+      </div>
+    </section>
+    
+    <section id="timeline" class="content-section">
+      <div class="section-head">
+        <div><div class="kicker">PUBLICATION HISTORY</div><h2>How the literature changed</h2></div>
+        <p>Count papers per year for the whole search or an individual topic. The final year is partial.</p>
+      </div>
+      <div class="timeline card">
+        <label>Series <select id="timeline-topic"><option value="">All search articles</option></select></label>
+        <div id="year-chart" role="img"></div>
+        <div id="year-detail" aria-live="polite"></div>
+      </div>
+      <div id="findings" class="finding-grid"></div>
+    </section>
+
+    <section id="theses" class="content-section">
+      <div class="section-head">
+        <div><div class="kicker">RMLIMS LUCKNOW</div><h2>Questions worth taking to a guide</h2></div>
+        <p>Clinical diagnostic applications on human tumor specimens, assessed against published studies and the department’s listed facilities.</p>
+      </div>
+      <div id="thesis-list" class="thesis-grid"></div>
+    </section>
+
+    <section id="methods" class="content-section methods">
+      <div class="section-head"><div><div class="kicker">DATA & REPRODUCIBILITY</div><h2>Read the map with context</h2></div></div>
+      <div class="method-grid">
+        <div class="card"><h3>Corpus</h3><p id="coverage"></p><p>PubMed’s annual baseline and daily update files distribute citation records. Full text has separate availability and reuse terms.</p><a href="https://pubmed.ncbi.nlm.nih.gov/download/" target="_blank" rel="noopener">NLM download documentation</a></div>
+        <div class="card"><h3>Connections</h3><p>Topic matches come from title, abstract, MeSH and keywords. A link requires both topics in the same record. Jaccard is shared papers divided by papers mentioning either topic. Lift is the observed overlap divided by the overlap expected under independence.</p><p>Co-mention can reflect background text, and distance depends on the 3D layout. Sparse connections suggest searches to run. They do not establish novelty.</p></div>
+        <div class="card wide"><details><summary>Exact PubMed query and date partitions</summary><pre id="query"></pre><ul id="windows"></ul></details></div>
+        <div class="card wide"><details><summary>Topic matching definitions</summary><dl id="definitions"></dl></details></div>
+      </div>
+    </section>
+  </main>
+  <footer><span>Pathology Atlas</span><a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">NIH PubMed</a><a href="https://www.drrmlims.in/Pathology" target="_blank" rel="noopener">RMLIMS Pathology</a></footer>
+  <noscript>Enable JavaScript to use the map and evidence browser.</noscript>
+</body>
+</html>

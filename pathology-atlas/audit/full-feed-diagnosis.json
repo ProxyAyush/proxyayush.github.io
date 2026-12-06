@@ -1,0 +1,174 @@
+{
+  "inventory_time": "2026-12-02T17:32:50.016551+00:00",
+  "inventory_files": 1753,
+  "edition": "26",
+  "complete": true,
+  "last_file": "pubmed26n1753.xml.gz",
+  "source": {
+    "upsert_events": 48442035,
+    "delete_events": 15226,
+    "files": 1753,
+    "bytes": 79207388696
+  },
+  "latest_records": {
+    "records": 41487118,
+    "book_records": 0,
+    "retracted_publication_tag": 35928,
+    "review_tag": 3585488,
+    "year_missing": 0,
+    "missing": {
+      "title": 43294,
+      "abstract": 11805942,
+      "author_affiliation": 11384740,
+      "mesh_descriptor": 7601389,
+      "primary_doi": 8926379,
+      "primary_pmcid": 29710221,
+      "structured_reference": 28036302,
+      "language": 0
+    }
+  },
+  "publication_year_strata": {
+    "1-1979": {
+      "records": 5813681,
+      "book_records": 0,
+      "retracted_publication_tag": 36,
+      "review_tag": 100077,
+      "year_missing": 0,
+      "missing": {
+        "title": 1458,
+        "abstract": 5162708,
+        "author_affiliation": 5672715,
+        "mesh_descriptor": 523079,
+        "primary_doi": 3801040,
+        "primary_pmcid": 5118120,
+        "structured_reference": 5392102,
+        "language": 0
+      }
+    },
+    "1980-1999": {
+      "records": 7771681,
+      "book_records": 0,
+      "retracted_publication_tag": 763,
+      "review_tag": 652127,
+      "year_missing": 0,
+      "missing": {
+        "title": 381,
+        "abstract": 2710664,
+        "author_affiliation": 3588442,
+        "mesh_descriptor": 437904,
+        "primary_doi": 3106805,
+        "primary_pmcid": 7206054,
+        "structured_reference": 6953748,
+        "language": 0
+      }
+    },
+    "2000-2009": {
+      "records": 6428406,
+      "book_records": 0,
+      "retracted_publication_tag": 3263,
+      "review_tag": 742771,
+      "year_missing": 0,
+      "missing": {
+        "title": 969,
+        "abstract": 1219171,
+        "author_affiliation": 800427,
+        "mesh_descriptor": 491425,
+        "primary_doi": 1187500,
+        "primary_pmcid": 5653563,
+        "structured_reference": 5437075,
+        "language": 0
+      }
+    },
+    "2010-2019": {
+      "records": 10416147,
+      "book_records": 0,
+      "retracted_publication_tag": 12631,
+      "review_tag": 986712,
+      "year_missing": 0,
+      "missing": {
+        "title": 14243,
+        "abstract": 1472348,
+        "author_affiliation": 911698,
+        "mesh_descriptor": 2016260,
+        "primary_doi": 716587,
+        "primary_pmcid": 6739446,
+        "structured_reference": 6274463,
+        "language": 0
+      }
+    },
+    "2020-2026": {
+      "records": 11043878,
+      "book_records": 0,
+      "retracted_publication_tag": 19235,
+      "review_tag": 1101990,
+      "year_missing": 0,
+      "missing": {
+        "title": 26243,
+        "abstract": 1240293,
+        "author_affiliation": 411312,
+        "mesh_descriptor": 4129781,
+        "primary_doi": 114403,
+        "primary_pmcid": 4981799,
+        "structured_reference": 3969156,
+        "language": 0
+      }
+    },
+    "2027-65535": {
+      "records": 13325,
+      "book_records": 0,
+      "retracted_publication_tag": 0,
+      "review_tag": 1811,
+      "year_missing": 0,
+      "missing": {
+        "title": 0,
+        "abstract": 758,
+        "author_affiliation": 146,
+        "mesh_descriptor": 2940,
+        "primary_doi": 44,
+        "primary_pmcid": 11239,
+        "structured_reference": 9758,
+        "language": 0
+      }
+    }
+  },
+  "search_overlap": {
+    "original_article_export": {
+      "queries_returned": 52441,
+      "present_in_final_bulk_state": 52434
+    },
+    "thoracic_EGFR": {
+      "queries_returned": 1174,
+      "present_in_final_bulk_state": 1174
+    },
+    "hematology_BCR_ABL": {
+      "queries_returned": 789,
+      "present_in_final_bulk_state": 789
+    },
+    "renal_EM": {
+      "queries_returned": 886,
+      "present_in_final_bulk_state": 884
+    },
+    "transfusion_DAT": {
+      "queries_returned": 1032,
+      "present_in_final_bulk_state": 1030
+    },
+    "endometrial_reflex": {
+      "queries_returned": 219,
+      "present_in_final_bulk_state": 219
+    }
+  },
+  "record_transitions": {
+    "baseline": {
+      "added": 39994988,
+      "replaced": 0,
+      "removed": 0,
+      "already_absent": 0
+    },
+    "updatefiles": {
+      "added": 1501983,
+      "replaced": 6945064,
+      "removed": 9853,
+      "already_absent": 5373
+    }
+  }
+}

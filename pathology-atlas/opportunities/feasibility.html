@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recruitment feasibility · Pathology Atlas</title>
+<link rel="stylesheet" href="../app.css">
+<link rel="stylesheet" href="feasibility.css">
+<script defer src="data.js"></script>
+<script defer src="feasibility.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">✳</span> Pathology Atlas</a><a id="return-link" href="../opportunities.html">Back to opportunity map</a></header>
+<main>
+<section class="opening">
+<p class="eyebrow" id="candidate">THESIS PLANNING</p>
+<h1>Can you recruit enough participants?</h1>
+<p>Use an audit of consecutive eligible patients and a local estimate of assay failures. The calculator estimates the chance that both groups reach your chosen targets.</p>
+</section>
+<div class="layout">
+<form id="inputs" class="box" autocomplete="off">
+<h2>Your department’s figures</h2>
+<p>Use counts of unique patients over the same period. Choose a comparator group you can recruit independently.</p>
+<fieldset class="dates"><legend>Study timeline</legend>
+<label for="audit">Months covered by the audit<input type="number" id="audit" min="0.01" step="any" required inputmode="decimal"></label>
+<label for="months">Months available to recruit<input type="number" id="months" min="0.01" step="any" required inputmode="decimal"></label>
+</fieldset>
+<div class="groups">
+<fieldset><legend>Cases</legend>
+<label for="case-count">Eligible patients in audit<input type="number" id="case-count" min="0" step="1" required inputmode="numeric"></label>
+<label for="case-yield">Expected evaluable yield (%)<input type="number" id="case-yield" min="0" max="100" step="any" required inputmode="decimal"></label>
+<label for="case-target">Evaluable patients needed<input type="number" id="case-target" min="1" max="1000000" step="1" required inputmode="numeric"></label>
+</fieldset>
+<fieldset><legend>Comparators</legend>
+<label for="control-count">Eligible patients in audit<input type="number" id="control-count" min="0" step="1" required inputmode="numeric"></label>
+<label for="control-yield">Expected evaluable yield (%)<input type="number" id="control-yield" min="0" max="100" step="any" required inputmode="decimal"></label>
+<label for="control-target">Evaluable patients needed<input type="number" id="control-target" min="1" max="1000000" step="1" required inputmode="numeric"></label>
+</fieldset>
+</div>
+<p class="note">Evaluable yield is the percentage of eligible patients expected to enrol and provide an interpretable index test and reference diagnosis.</p>
+<button type="submit">Estimate recruitment</button>
+</form>
+<section class="box results" aria-label="Estimated recruitment feasibility" aria-live="polite" aria-atomic="true">
+<h2>Chance of reaching both targets</h2>
+<p class="big" id="joint">—</p>
+<p id="summary">Enter the figures from your audit to estimate recruitment.</p>
+<div class="result-rows" id="parts" hidden></div>
+</section>
+</div>
+<section class="assumptions"><h2>What changes this estimate?</h2>
+<p>The model treats monthly eligible arrivals as a steady Poisson process and each patient’s evaluable yield as independent. It multiplies the case and comparator probabilities because they are recruited separately. Matched pairs, shared testing bottlenecks or seasonal referrals can change the joint chance substantially.</p>
+<p>The calculation treats your estimated rates as known. Short audits and small pilot batches add uncertainty. Change the inputs to see how fewer referrals or more failed assays affect recruitment. Choose sample targets separately based on the precision your diagnostic comparison needs. Marker accuracy, biological novelty and local ethics approval each require independent assessment.</p></section>
+</main>
+</body>
+</html>

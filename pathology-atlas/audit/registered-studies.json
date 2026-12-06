@@ -1,0 +1,568 @@
+{
+ "request": "https://clinicaltrials.gov/api/v2/studies?query.cond=Lung+Cancer&query.term=EGFR+AND+%28%22pleural+effusion%22+OR+%22pleural+fluid%22%29&pageSize=100&countTotal=true&fields=NCTId%2CBriefTitle%2COverallStatus%2CStudyType%2CLocationCountry%2CHasResults",
+ "data": {
+  "totalCount": 13,
+  "studies": [
+   {
+    "protocolSection": {
+     "identificationModule": {
+      "nctId": "NCT04806412",
+      "briefTitle": "Oncodrivers in Malignant Pleural Effusions Associated With Non-small Cell Lung Cancer: A Prospective Study."
+     },
+     "statusModule": {
+      "overallStatus": "RECRUITING"
+     },
+     "designModule": {
+      "studyType": "INTERVENTIONAL"
+     },
+     "contactsLocationsModule": {
+      "locations": [
+       {
+        "country": "Denmark"
+       }
+      ]
+     }
+    },
+    "hasResults": false
+   },
+   {
+    "protocolSection": {
+     "identificationModule": {
+      "nctId": "NCT00079235",
+      "briefTitle": "CCI-779 in Treating Patients With Stage IIIB (With Pleural Effusion) or Stage IV Non-Small Cell Lung Cancer"
+     },
+     "statusModule": {
+      "overallStatus": "COMPLETED"
+     },
+     "designModule": {
+      "studyType": "INTERVENTIONAL"
+     },
+     "contactsLocationsModule": {
+      "locations": [
+       {
+        "country": "United States"
+       }
+      ]
+     }
+    },
+    "hasResults": false
+   },
+   {
+    "protocolSection": {
+     "identificationModule": {
+      "nctId": "NCT01999985",
+      "briefTitle": "Phase I Trial of Afatinib (BIBW 2992) and Dasatinib in Non-small Cell Lung Cancer (NSCLC)"
+     },
+     "statusModule": {
+      "overallStatus": "COMPLETED"
+     },
+     "designModule": {
+      "studyType": "INTERVENTIONAL"
+     },
+     "contactsLocationsModule": {
+      "locations": [
+       {
+        "country": "United States"
+       }
+      ]
+     }
+    },
+    "hasResults": true
+   },
+   {
+    "protocolSection": {
+     "identificationModule": {
+      "nctId": "NCT03987087",
+      "briefTitle": "A Randomized Study of Primary Tumor Radiotherapy for Patients With MPE Stage IV NSCLC"
+     },
+     "statusModule": {
+      "overallStatus": "UNKNOWN"
+     },
+     "designModule": {
+      "studyType": "INTERVENTIONAL"
+     },
+     "contactsLocationsModule": {
+      "locations": [
+       {
+        "country": "China"
+       }
+      ]
+     }
+    },
+    "hasResults": false
+   },
+   {
+    "protocolSection": {
+     "identificationModule": {
+      "nctId": "NCT02616211",
+      "briefTitle": "An Integrated Approach to Treating Recurrent Thoracic Carcinomas Resistant to Tyrosine Kinase Inhibitors"
+     },
+     "statusModule": {
+      "overallStatus": "COMPLETED"
+     },
+     "designModule": {
+      "studyType": "OBSERVATIONAL"
+     },
+     "contactsLocationsModule": {
+      "locations": [
+       {
+        "country": "United States"
+       }
+      ]
+     }
+    },
+    "hasResults": false
+   },
+   {
+    "protocolSection": {
+     "identificationModule": {
+      "nctId": "NCT07636252",
+      "briefTitle": "Ex Vivo Drug Response Profiling and Outcome Prediction in Lung Adenocarcinoma"
+     },
+     "statusModule": {
+      "overallStatus": "RECRUITING"
+     },
+     "designModule": {
+      "studyType": "OBSERVATIONAL"
+     },
+     "contactsLocationsModule": {
+      "locations": [
+       {
+        "country": "Israel"
+       }
+      ]
+     }
+    },
+    "hasResults": false
+   },
+   {
+    "protocolSection": {
+     "identificationModule": {
+      "nctId": "NCT00126581",
+      "briefTitle": "Erlotinib Hydrochloride With or Without Carboplatin and Paclitaxel in Treating Patients With Stage III-IV Non-small Cell Lung Cancer"
+     },
+     "statusModule": {
+      "overallStatus": "COMPLETED"
+     },
+     "designModule": {
+      "studyType": "INTERVENTIONAL"
+     },
+     "contactsLocationsModule": {
+      "locations": [
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       },
+       {
+        "country": "United States"
+       }
+      ]
+     }
+    },
+    "hasResults": true
+   },
+   {
+    "protocolSection": {
+     "identificationModule": {
+      "nctId": "NCT00402896",
+      "briefTitle": "Malignant Pleural Effusion With ZD6474"
+     },
+     "statusModule": {
+      "overallStatus": "TERMINATED"
+     },
+     "designModule": {
+      "studyType": "INTERVENTIONAL"
+     },
+     "contactsLocationsModule": {
+      "locations": [
+       {
+        "country": "United States"
+       }
+      ]
+     }
+    },
+    "hasResults": true
+   },
+   {
+    "protocolSection": {
+     "identificationModule": {
+      "nctId": "NCT07482605",
+      "briefTitle": "Furmonertinib Plus Radiotherapy for EGFR+ NSCLC With Pleural Effusion"
+     },
+     "statusModule": {
+      "overallStatus": "NOT_YET_RECRUITING"
+     },
+     "designModule": {
+      "studyType": "INTERVENTIONAL"
+     }
+    },
+    "hasResults": false
+   },
+   {
+    "protocolSection": {
+     "identificationModule": {
+      "nctId": "NCT00717002",
+      "briefTitle": "Detection of EGFR Mutations in the Blood of Patients With Non-small Cell Lung Cancer: a Feasibility Study"
+     },
+     "statusModule": {
+      "overallStatus": "COMPLETED"
+     },
+     "designModule": {
+      "studyType": "OBSERVATIONAL"
+     },
+     "contactsLocationsModule": {
+      "locations": [
+       {
+        "country": "Singapore"
+       }
+      ]
+     }
+    },
+    "hasResults": false
+   },
+   {
+    "protocolSection": {
+     "identificationModule": {
+      "nctId": "NCT00752076",
+      "briefTitle": "Detection of EGFR Mutation in Malignant Pleural Effusion of Lung Cancer Patients and Cancer Cell Lines Establishment"
+     },
+     "statusModule": {
+      "overallStatus": "UNKNOWN"
+     },
+     "designModule": {
+      "studyType": "INTERVENTIONAL"
+     },
+     "contactsLocationsModule": {
+      "locations": [
+       {
+        "country": "Taiwan"
+       },
+       {
+        "country": "Taiwan"
+       }
+      ]
+     }
+    },
+    "hasResults": false
+   },
+   {
+    "protocolSection": {
+     "identificationModule": {
+      "nctId": "NCT07498595",
+      "briefTitle": "TILs Plus Third-Generation EGFR-TKI Therapy for TKI-Resistant NSCLC"
+     },
+     "statusModule": {
+      "overallStatus": "NOT_YET_RECRUITING"
+     },
+     "designModule": {
+      "studyType": "INTERVENTIONAL"
+     }
+    },
+    "hasResults": false
+   },
+   {
+    "protocolSection": {
+     "identificationModule": {
+      "nctId": "NCT06863818",
+      "briefTitle": "Overcoming Resistance to EGFR Neutralization by Combination of Monoclonal Antibodies and Novel Cancer Drugs"
+     },
+     "statusModule": {
+      "overallStatus": "UNKNOWN"
+     },
+     "designModule": {
+      "studyType": "OBSERVATIONAL"
+     },
+     "contactsLocationsModule": {
+      "locations": [
+       {
+        "country": "Italy"
+       }
+      ]
+     }
+    },
+    "hasResults": false
+   }
+  ]
+ }
+}

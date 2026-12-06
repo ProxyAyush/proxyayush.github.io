@@ -1,0 +1,9 @@
+.audit-entry,.muted,#count,#denom{font-size:.9rem;color:var(--muted)}
+.content-section .section-head{display:block}.content-section .section-head p{margin-top:.55rem;max-width:72ch}
+.filters,.pager,#lookup{display:flex;gap:1rem;align-items:end;flex-wrap:wrap}
+.filters label:first-child{flex:1;min-width:12rem}
+input{color:var(--text);background:#111c29;border:1px solid #435363;padding:.58rem .72rem;border-radius:.4rem;font:inherit}
+#papers-list{padding-left:1.8rem}#papers-list li{padding:.7rem 0;border-bottom:1px solid var(--stroke)}
+#papers-list small{display:block;color:var(--muted)}
+table{border-collapse:collapse;width:100%;margin-top:.65rem}td,th{padding:.45rem .2rem;border-bottom:1px solid var(--stroke);text-align:right;font-variant-numeric:tabular-nums}th:first-child,td:first-child{text-align:left}
+button:disabled{opacity:.4}.card ul{padding-left:1.25rem}.card li{margin:.35rem 0}#lookup-result{margin-top:1rem}#lookup-result p{margin:.6rem 0}

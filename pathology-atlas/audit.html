@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Evidence audit · Pathology Atlas</title>
+<link rel="stylesheet" href="app.css"><link rel="stylesheet" href="audit.css">
+<script defer src="audit/audit-data.js"></script><script defer src="audit/block-offsets.js"></script>
+<script defer src="audit/evidence-data.js"></script><script defer src="audit.js"></script>
+</head><body>
+<header class="top"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span> Pathology Atlas</a>
+<nav aria-label="Sections"><a href="opportunities.html">Ranked opportunities</a><a href="marker.html">THBD marker</a><a href="index.html#map">3D map</a><a href="#papers">EGFR papers</a><a href="#feed">PubMed audit</a><a href="index.html#theses">Thesis leads</a></nav>
+<a class="download" href="#downloads">Get datasets</a></header>
+<main>
+<section class="hero"><div class="kicker">EVIDENCE AUDIT · 2 DECEMBER 2026</div>
+<h1>What the first<br>search missed<span>.</span></h1>
+<div class="intro"><p>Searching by disease and specimen recovered lung cancer studies that the original pathology and PCR filters missed, including work from Lucknow.</p></div></section>
+<div class="metrics"><div><span>Thoracic EGFR search</span><strong>1,174</strong></div><div><span>In the original atlas</span><strong>77</strong></div><div><span>Additional citations</span><strong>1,097</strong></div><div><span>Recovered DOI fields¹</span><strong>640</strong></div></div>
+<p class="muted">¹ Across the original tumor pathology dataset. Search hits require clinical eligibility screening.</p>
+<section class="content-section"><div class="section-head"><div class="kicker">THESIS EVIDENCE</div><h2>Three papers that change the question</h2></div>
+<div class="thesis-grid">
+<article class="card"><h3>Local precedent</h3><p>RMLIMS researchers compared lung adenocarcinoma cell blocks and biopsies using immunostaining. Their study fell outside the original atlas.</p><a href="https://pubmed.ncbi.nlm.nih.gov/30745733/">RMLIMS cell-block study</a></article>
+<article class="card"><h3>Who reaches testing?</h3><p>AIIMS New Delhi collected 299 pleural supernatants. Twenty entered the molecular study, and ten of eleven comparator-positive cases matched. The selection step matters when estimating patient-level yield.</p><a href="https://pubmed.ncbi.nlm.nih.gov/38704351/">AIIMS pleural-fluid study</a></article>
+<article class="card"><h3>A better starting point</h3><p>A series of 1,410 EGFR requests already assessed specimen inadequacy. Starting at diagnosis would also capture eligible patients whose samples never reach the molecular laboratory.</p><a href="https://pubmed.ncbi.nlm.nih.gov/23207445/">Consecutive-request study</a> · <a href="index.html#theses">Revised thesis design</a></article>
+</div></section>
+<section id="papers" class="content-section"><div class="section-head"><div><div class="kicker">CLINICAL SEARCH</div><h2>Explore the EGFR evidence</h2></div><p>Search titles, journals or PMIDs. Location filters use author affiliation text.</p></div>
+<div class="card"><div class="filters"><label>Search papers<input type="search" id="q" placeholder="Title, journal or PMID"></label><label>Show<select id="subset"><option value="all">All candidate papers</option><option value="new">Outside original atlas</option><option value="old">In original atlas</option><option value="india">India affiliation</option><option value="lucknow">Lucknow affiliation</option></select></label></div>
+<p id="count" aria-live="polite"></p><ol id="papers-list"></ol><div class="pager"><button id="back" type="button">Previous</button><button id="next" type="button">Next</button></div></div></section>
+<section id="feed" class="content-section"><div class="section-head"><div><div class="kicker">NLM DISTRIBUTION</div><h2>Inside 41,487,118 citations</h2></div><p>Field presence after all 1,334 baseline and 419 update files were applied. The 3D graph uses the separate, targeted tumor pathology search.</p></div>
+<div class="method-grid"><article class="card"><h3>Missing metadata</h3><label>Publication year<select id="period"><option value="all">All years</option></select></label><p id="denom"></p><table><thead><tr><th>Field</th><th>Missing</th><th>Share</th></tr></thead><tbody id="missing"></tbody></table></article>
+<article class="card"><h3>Inspect a PubMed record</h3><p>Look up a PMID to see the fields present in the audited XML snapshot.</p><form id="lookup"><label>PMID<input required inputmode="numeric" pattern="[1-9][0-9]{0,8}" id="pmid" value="38704351"></label><button>Check record</button></form><div id="lookup-result" aria-live="polite"></div></article></div></section>
+<section id="downloads" class="content-section"><div class="section-head"><div><div class="kicker">DATA & SOURCES</div><h2>Take the evidence with you</h2></div><p>Downloads use the December 2 snapshot. Source links open the underlying services.</p></div>
+<div class="method-grid">
+<article class="card"><h3>Datasets</h3><ul>
+<li><a download href="audit/pathology-data-audit.xlsx">Audit workbook (XLSX)</a></li><li><a download href="audit/expanded-egfr-records.csv">1,174 EGFR citations (CSV)</a></li><li><a download href="audit/atlas-citations-repaired.csv.gz">Atlas citations with DOI provenance (CSV.GZ)</a></li><li><a download href="audit/pubmed-field-index.zip">Complete PMID field index and schema (ZIP, 20 MB)</a></li><li><a download href="audit/full-feed-diagnosis.json">Full-feed counts (JSON)</a></li><li><a download href="audit/full-feed-audit-source.zip">Reproducible scanner (ZIP)</a></li><li><a download href="audit/searches.json">Queries and retrieved PMIDs (JSON)</a></li></ul></article>
+<article class="card"><h3>Cross-source checks</h3><p>OpenAlex supplied 640 DOI matches verified by PMID, normalized title and year. Crossref independently supported one. The export keeps original and resolved identifiers.</p><p>ClinicalTrials.gov and Europe PMC each returned 13 leads in separate searches. Registry entries and preprint versions can overlap published cohorts.</p><ul><li><a href="https://clinicaltrials.gov/study/NCT04806412">Registered pleural-effusion study</a> · <a href="audit/registered-studies.json">Registry snapshot</a></li><li><a href="audit/europepmc.json">Europe PMC preprint results</a></li><li><a href="https://doi.org/10.1111/cyt.70124">AIIMS conference abstract collection</a> · <a href="audit/conference-metadata.json">Crossref record</a></li></ul></article></div></section>
+</main><footer><a href="index.html">Pathology Atlas</a><a href="https://pubmed.ncbi.nlm.nih.gov/download/">NLM data documentation</a></footer></body></html>

@@ -1,0 +1,50 @@
+[
+  {
+    "requires_pathology_terms": false,
+    "requires_PCR_terms": false,
+    "requires_tumor_terms": false,
+    "hits": 1174
+  },
+  {
+    "requires_pathology_terms": true,
+    "requires_PCR_terms": false,
+    "requires_tumor_terms": false,
+    "hits": 245
+  },
+  {
+    "requires_pathology_terms": false,
+    "requires_PCR_terms": true,
+    "requires_tumor_terms": false,
+    "hits": 283
+  },
+  {
+    "requires_pathology_terms": true,
+    "requires_PCR_terms": true,
+    "requires_tumor_terms": false,
+    "hits": 77
+  },
+  {
+    "requires_pathology_terms": false,
+    "requires_PCR_terms": false,
+    "requires_tumor_terms": true,
+    "hits": 1139
+  },
+  {
+    "requires_pathology_terms": true,
+    "requires_PCR_terms": false,
+    "requires_tumor_terms": true,
+    "hits": 243
+  },
+  {
+    "requires_pathology_terms": false,
+    "requires_PCR_terms": true,
+    "requires_tumor_terms": true,
+    "hits": 279
+  },
+  {
+    "requires_pathology_terms": true,
+    "requires_PCR_terms": true,
+    "requires_tumor_terms": true,
+    "hits": 77
+  }
+]

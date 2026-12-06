@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore ranked disease–marker hypotheses and trace the PubMed papers connecting them.">
+  <title>Research opportunities · Pathology Atlas</title>
+  <link rel="stylesheet" href="app.css">
+  <link rel="stylesheet" href="opportunities/style.css">
+  <script defer src="opportunities/data.js"></script>
+  <script defer src="opportunities/screen.js"></script>
+  <script defer src="opportunities/ui.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html"><span aria-hidden="true" class="brand-mark">✳</span> Pathology Atlas</a>
+    <nav aria-label="Atlas"><a href="opportunities.html" aria-current="page">Opportunities</a><a href="index.html#map">Literature map</a><a href="marker.html">THBD study</a><a href="audit.html">Data audit</a></nav>
+    <a class="download" href="opportunities/ranking.csv.gz" download>Download ranking</a>
+  </header>
+  <main>
+    <section class="opening">
+      <div><p class="eyebrow">Disease–marker discovery</p><h1>Research opportunities<span>.</span></h1></div>
+      <p>Find a marker that appears in a related disease and follow the papers that connect them. Each proposed pair has zero direct co-mentions in the indexed sample.</p>
+    </section>
+    <div class="summary" aria-label="Scope of the analysis">
+      <div><strong id="stat-ranks">…</strong><span>Ranked hypotheses</span></div>
+      <div><strong id="stat-diseases">…</strong><span>Diseases with candidates</span></div>
+      <div><strong id="stat-markers">…</strong><span>Candidate markers</span></div>
+      <div><strong id="stat-papers">…</strong><span>PubMed articles analyzed</span></div>
+    </div>
+    <noscript><p class="empty">JavaScript powers the interactive map. The complete ranking is available in the CSV download above.</p></noscript>
+    <p id="load-error" class="empty" hidden>Data could not be loaded. Reload the page or download the ranking above.</p>
+    <section id="overview" aria-labelledby="overview-title" class="block">
+      <div class="heading"><div><p class="eyebrow">All hypotheses</p><h2 id="overview-title">Disease–marker landscape</h2></div><p>Each colored cell is one ranked pair. Brighter cells have a higher forecast. Select a cell to inspect its evidence network.</p></div>
+      <div class="matrix-panel">
+        <div class="matrix-tools"><label>Disease family on map<select id="matrix-family"><option value="">All families</option></select></label><p id="matrix-scale" class="matrix-key"></p></div>
+        <div class="matrix-frame" id="matrix-frame"><canvas id="matrix" tabindex="0" role="group" aria-label="All candidate pairs grouped by disease and marker. Use arrow keys to move and Enter to inspect."></canvas></div>
+        <div class="matrix-status"><span id="matrix-status" role="status"></span><button type="button" id="matrix-open">Inspect this pair</button></div>
+      </div>
+    </section>
+    <section aria-labelledby="explore-title" class="block" id="explore">
+      <div class="heading"><div><p class="eyebrow">Evidence network</p><h2 id="explore-title">Explore a connection</h2></div><a href="#rankings">Browse all hypotheses</a></div>
+      <div class="workbench">
+        <div class="graph-panel">
+          <div class="graph-title"><div><span class="meta">Target disease</span><h3 id="focus-disease">Loading the network…</h3></div><div class="graph-tools"><button type="button" id="rotate-left" aria-label="Rotate network left" title="Rotate left">↶</button><button type="button" id="rotate-right" aria-label="Rotate network right" title="Rotate right">↷</button><button type="button" id="graph-reset">Reset view</button></div></div>
+          <div class="sky" id="sky"><svg id="graph" role="group" aria-labelledby="graph-name graph-desc"><title id="graph-name">Opportunity network</title><desc id="graph-desc">The selected disease connects to candidate markers with dashed lines. A solid path gives the three observed co-mentions for the selected pair. Paper links are listed below.</desc></svg></div>
+          <div class="graph-foot"><div class="legend-line"><span><i class="stroke dash"></i> Five-year forecast</span><span><i class="stroke"></i> Observed co-mention</span></div><p>Drag to orbit. Select a marker to inspect its evidence.</p></div>
+        </div>
+        <aside class="readout" aria-labelledby="candidate-title">
+          <div class="readout-top"><span class="eyebrow">Selected hypothesis</span><span class="rank" id="selected-rank"></span></div>
+          <h3 id="candidate-title"></h3><p id="selected-family" class="muted"></p>
+          <div class="prob-wrap"><div id="selected-prob" class="prob">…</div><strong>Chance of a first co-mention</strong><p>A paper in this corpus mentions both terms during 2027–2031. Diagnostic performance and local feasibility need separate study.</p></div>
+          <p id="pcr-detail"></p>
+          <p id="wider"></p>
+          <div class="readout-links"><a id="pubmed-search" rel="noopener" target="_blank">Check wider PubMed literature ↗</a><a id="feasibility" href="opportunities/feasibility.html">Estimate local recruitment feasibility</a><a id="permalink" href="#explore">Link to this hypothesis</a><a href="opportunities/screen.html">Check wider PubMed precedents</a><a href="opportunities/expression/index.html">Explore tissue-expression checks</a></div>
+        </aside>
+      </div>
+      <div class="evidence-head"><h3>Follow the published path</h3><span>Each step cites papers containing both terms.</span></div>
+      <div id="paper-path" class="paper-path"></div>
+    </section>
+    <section aria-labelledby="ranking-title" class="block" id="rankings">
+      <div class="heading"><div><p class="eyebrow">Candidate index</p><h2 id="ranking-title">Ranked hypotheses</h2></div><p>Higher ranks indicate a higher estimated chance of a future publication mentioning the pair.</p></div>
+      <div class="filters">
+        <label>Search diseases or markers<input type="search" id="search" placeholder="e.g. thyroid or BRAF" autocomplete="off"></label>
+        <label>Disease family<select id="family"><option value="">All families</option></select></label>
+        <label>Assay evidence<select id="assay"><option value="">Any assay</option><option value="pcr">Marker with qPCR or digital PCR papers</option></select></label>
+        <label>Wider PubMed check<select id="prior"><option value="">All hypotheses</option><option value="zero">Screened · zero hits</option><option value="known">Screened · prior hit(s)</option><option value="unchecked">Awaiting screen</option></select></label>
+        <label>Sort by<select id="sort"><option value="rank">Forecast rank</option><option value="pcr">PCR paper count</option><option value="path">Weakest path step, most papers</option></select></label>
+      </div>
+      <div id="result-count" class="result-count" role="status"></div>
+      <div class="list-wrap"><table class="results"><thead><tr><th scope="col">Rank</th><th scope="col">Disease and candidate marker</th><th scope="col">Five-year probability</th><th scope="col">Marker PCR papers</th></tr></thead><tbody id="rows"></tbody></table><p id="empty" class="empty" hidden>No hypotheses match these filters. <button type="button" id="clear">Clear filters</button></p></div>
+      <div class="pagination"><button type="button" id="prev">Previous</button><span id="page"></span><button type="button" id="next">Next</button><label class="jump">Jump to page<input id="jump" type="number" min="1" inputmode="numeric"></label><button id="go" type="button">Go</button></div>
+    </section>
+    <section id="validation" aria-labelledby="validation-title" class="block">
+      <div class="heading"><div><p class="eyebrow">Retrospective validation</p><h2 id="validation-title">How often did a link appear?</h2></div><a href="opportunities/reproduce.zip" download>Download methods and code</a></div>
+      <div class="validation-grid"><div class="validation-copy"><p>The model learned from pairs eligible in 2005 and 2010 and their subsequent five-year outcomes. The 2015 cohort supplied the probability calibration. The historical test used the 2020 cohort and outcomes through 2025. Across that test the model forecast 6.0% and observed 4.4%. The live forecast uses those latest outcomes to recalibrate the same ranking model. Pairs near the top share a probability estimated from a group.</p><p id="held-summary"></p><p id="model-score"></p><p id="pop-score"></p><p><a href="opportunities/holdout.csv.gz" download>Download held-out predictions</a></p><p id="sample-info"></p><p>The searches favor pathology journals and tumor PCR research. Disease names and marker aliases can be missed, and co-mention can reflect a comparison, background reference or review. Read the linked papers and search other literature before proposing a thesis.</p></div><div class="calibration"><h3>Forecast versus observed</h3><p>Pairs grouped by predicted probability in the held-out window.</p><table><thead><tr><th>Pairs</th><th>Mean forecast</th><th>Observed</th></tr></thead><tbody id="bins"></tbody></table></div></div>
+    </section>
+  </main>
+  <footer><a href="index.html">Pathology Atlas</a><span>Source records from NIH PubMed</span></footer>
+</body>
+</html>
